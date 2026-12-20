@@ -391,7 +391,7 @@ A: 请在 GitHub 仓库提交 Issue，我们会尽快回复。
 
 ## 许可证
 
-MIT 许可证 - 详见 [LICENSE](LICENSE) 文件
+MIT + NO CLAUDE 许可证 (MITNC-1.0) - 详见 [LICENSE](LICENSE) 与 [LICENSE_EN](LICENSE_EN) 文件
 
 ## 作者
 
