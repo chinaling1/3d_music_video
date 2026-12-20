@@ -391,7 +391,7 @@ A: Please submit an Issue in the GitHub repository, we will respond as soon as p
 
 ## License
 
-MIT License - See [LICENSE_EN](LICENSE_EN) file
+MIT + NO CLAUDE License (MITNC-1.0) - See [LICENSE](LICENSE) and [LICENSE_EN](LICENSE_EN) files
 
 ## Author
 
