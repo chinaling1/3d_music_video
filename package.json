@@ -23,7 +23,7 @@
     "mmd"
   ],
   "author": "3D Video Studio Team",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "devDependencies": {
     "clang-format": "^1.8.0",
     "cpplint": "^1.6.0"
